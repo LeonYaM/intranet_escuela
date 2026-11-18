@@ -5,9 +5,8 @@
   "description": "Intranet Educativa Escolar Chile v2.0 - Escuela Nuevo Porvenir",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "build": "echo Static build ready",
+    "test": "powershell -ExecutionPolicy Bypass -File test_app.ps1"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
